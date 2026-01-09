@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env secrets
+.env
+.env.*
+!.env.example
+
+# FAISS / local indexes (se você salvar em disco futuramente)
+*.faiss
+*.pkl
+*.index
+
+# IDE
+.vscode/
+.idea/
